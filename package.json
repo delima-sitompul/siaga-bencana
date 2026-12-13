@@ -1,0 +1,27 @@
+{
+  "name": "siaga-bencana",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/api.test.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "python3 scripts/build-data.py",
+    "data:dash": "node scripts/build-dashboard.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "devDependencies": {
+    "@svg-maps/indonesia": "^2.0.0",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1"
+  }
+}
